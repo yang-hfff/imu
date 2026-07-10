@@ -1,0 +1,4 @@
+SCL - PD9
+SDA - PE15
+AD0 - PE9
+INT - PE7
