@@ -4,26 +4,6 @@
 #include <stdint.h>
 
 
-
-/**
- * @brief 
- * @param 
- * @retval 
- */
-typedef struct 
-{
-	float Pitch; 	//俯仰角
-	float Roll;		//横滚角
-	float Yaw;		//偏航角
-	short gyrox; 	//x角速度
-	short gyroy;	//y角速度
-	short gyroz;	//z角速度
-	short accx;		//x角加速度
-	short accy;		//y角加速度
-	short accz;		//z角加速度
-}DmpDat_t;
-
-
 //#define MPU6050_ACCEL_OFFS_REG		0X06	//accel_offs寄存器,可读取版本号,寄存器手册未提到
 //#define MPU6050_PROD_ID_REG			0X0C	//prod id寄存器,在寄存器手册未提到
 #define MPU6050_SELF_TESTX_REG		0X0D	//自检寄存器X
