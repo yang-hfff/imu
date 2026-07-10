@@ -78,7 +78,6 @@ void KalmanFilter(void)
     z[1] = atan2f(-ax_gra, sqrtf(ay_gra * ay_gra + az_gra * az_gra)) * rad2deg; // pitch
 
     //得到导数
-
     float droll = gx_deg + gy_deg * sinf(roll*deg2rad) * tanf(pitch*deg2rad) + gz_deg * cosf(roll*deg2rad) * tanf(pitch*deg2rad);
     float dpitch = gy_deg * cosf(roll*deg2rad) - gz_deg * sinf(roll*deg2rad);
 

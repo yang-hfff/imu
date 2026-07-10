@@ -56,7 +56,7 @@ void EXTI9_5_IRQHandler(void)
 			MPU6050_Get_Accelerometer(&ax, &ay, &az);
 
 			//更新姿态角
-			UpdateIMU();
+			KalmanFilter();
 
 			EXTI_ClearITPendingBit(EXTI_Line7);
 		}
