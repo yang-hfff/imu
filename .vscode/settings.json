@@ -1,0 +1,22 @@
+{
+    "editor.fontSize": 14,
+    "editor.fontFamily": "Consolas, 'Fira Code', monospace",
+    "editor.tabSize": 4,
+    "editor.detectIndentation": false,
+    "files.encoding": "utf8",
+
+    "files.autoSave": "onFocusChange",
+    "editor.formatOnSave": false,
+    "editor.formatOnPaste": false,
+    "editor.defaultFormatter": "ms-vscode.cpptools",
+    "editor.suggestSelection": "recentlyUsedByPrefix",
+
+    "terminal.integrated.defaultProfile.windows": "bash",
+
+    "editor.smoothScrolling": true,
+    "editor.cursorBlinking": "expand",
+    "editor.cursorSmoothCaretAnimation": "on",
+    "workbench.list.smoothScrolling": true,
+    "workbench.colorTheme": "Dark+",
+    "editor.colorDecorators": false,
+}

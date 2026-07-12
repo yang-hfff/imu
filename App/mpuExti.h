@@ -3,7 +3,7 @@
 
 #include "stm32f10x.h"
 #include "mpu6050.h"
-#include "imu.h"
+#include "Quaternion.h"
 
 void MPU6050_EXTI_Init(void);
 
