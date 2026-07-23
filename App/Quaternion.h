@@ -13,6 +13,9 @@ extern int16_t gz;
 extern int16_t ax;
 extern int16_t ay;
 extern int16_t az;
+extern int16_t mx;
+extern int16_t my;
+extern int16_t mz;
 
 
 //转换单位(g,deg/s)
@@ -22,6 +25,9 @@ extern float az_gra;
 extern float gx_deg;
 extern float gy_deg;
 extern float gz_deg;
+extern float mx_cal;
+extern float my_cal;
+extern float mz_cal;
 
 
 // 四元数的元素，代表估计方向
@@ -38,6 +44,5 @@ extern float yaw;
 void UpdateIMU(void);
 
 #endif //__QUATERNION_H__
-
 
 

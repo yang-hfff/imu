@@ -42,6 +42,7 @@ C_SRC       := $(APP_DIR)/delay.c \
                $(APP_DIR)/uart.c \
                $(APP_DIR)/i2c.c \
                $(APP_DIR)/mpu6050.c \
+               $(APP_DIR)/qmc5883p.c \
                $(APP_DIR)/Quaternion.c \
                $(APP_DIR)/mpuExti.c \
                $(APP_DIR)/main.c \

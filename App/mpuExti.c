@@ -1,5 +1,6 @@
 #include "mpuExti.h"
 #include "mpu6050.h"
+#include "qmc5883p.h"
 
 
 static void AD0_Init(void)
@@ -54,6 +55,18 @@ void EXTI9_5_IRQHandler(void)
 			//读取传感器数据
 			MPU6050_Get_Gyroscope(&gx, &gy, &gz);
 			MPU6050_Get_Accelerometer(&ax, &ay, &az);
+			if (QMC5883P_GetData(&mx, &my, &mz) == QMC5883P_OK)
+			{
+				float qmc_x;
+				float qmc_y;
+				float qmc_z;
+
+				magnetometer_calibrate((float)mx, (float)my, (float)mz,
+									   &qmc_x, &qmc_y, &qmc_z);
+				mx_cal = -qmc_x;
+				my_cal = -qmc_y;
+				mz_cal = qmc_z;
+			}
 
 			//更新姿态角
 			UpdateIMU();
